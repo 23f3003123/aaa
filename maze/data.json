@@ -2,5 +2,7 @@
   "code": "tds-cff41d7769",
   "orders": 14,
   "revenue": 7155,
-  "top_item": "samosa"
+  "top_item": "samosa",
+  "version": 2,
+  "currency": "INR"
 }
